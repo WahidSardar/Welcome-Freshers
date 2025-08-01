@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Freshers!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://postimg.cc/JDmSXc9v') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+      max-width: 90%;
+      backdrop-filter: blur(10px);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+      color: #f7c04a;
+      animation: fadeIn 2s ease-out;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      line-height: 1.5;
+    }
+
+    .signature {
+      margin-top: 2rem;
+      font-weight: bold;
+    }
+
+    .highlight {
+      color: #60ffe3;
+    }
+
+    .contact {
+      font-style: italic;
+      margin-top: 0.5rem;
+      color: #ffdede;
+    }
+
+    @media (min-width: 600px) {
+      h1 {
+        font-size: 3rem;
+      }
+
+      p {
+        font-size: 1.2rem;
+      }
+
+      .container {
+        max-width: 600px;
+        padding: 2rem 3rem;
+      }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome Freshers! 💐</h1>
+    <p>Your college journey begins today – <span class="highlight">make it count!</span> We’re here to guide and support you at every step.</p>
+    <p>Feel free to reach out anytime. ❤</p>
+    <div class="signature">
+      UVESH KHAN<br/>
+      Joint Secretary<br/>
+      Pol Sci Dept.
+      <div class="contact">7668906860</div>
+    </div>
+  </div>
+</body>
+</html>
